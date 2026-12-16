@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "voicestudio": {
+      "url": "http://127.0.0.1:3900/mcp/",
+      "headers": {
+        "X-OmniVoice-Client-Id": "antigravity"
+      }
+    },
+    "moestech-ai": {
+      "command": "/usr/local/bin/node",
+      "args": [
+        "/Users/<YOUR_USERNAME>/.gemini/config/mcp-servers/moestech-ai/server.mjs"
+      ],
+      "env": {
+        "OPENAI_BASE_URL": "https://ai.moestech.my.id/v1",
+        "OPENAI_API_KEY": "<YOUR_MOESTECH_AI_API_KEY>",
+        "OPENAI_MODEL": "qwen4-35b-a3b"
+      }
+    }
+  }
+}

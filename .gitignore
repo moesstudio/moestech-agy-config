@@ -1,0 +1,15 @@
+# Never commit secrets, credentials, or machine-specific configs
+mcp_config.json
+config.json
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# OS & Python cache artifacts
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.datacloud_skills_manifest
